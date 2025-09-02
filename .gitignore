@@ -1,0 +1,19 @@
+# Python-related files
+__pycache__/
+*.pyc
+
+# Virtual environment directory
+.venv/
+venv/
+env/
+
+# Data and models
+data/
+models/
+*.h5
+*.pt
+*.bin
+
+# Log files and temporary files
+*.log
+temp/
